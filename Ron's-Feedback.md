@@ -1,4 +1,4 @@
-- In data processing step, you could use a loop over a series of regex patterns instead of repeating code. Also, is the grep run in a case-insensitive way? Would be useful to do so, or, alternatively, to covert all strings to upper or lower (eg. `toupper()`). For example:
+- In data processing step, you could use a loop over a series of regex patterns instead of repeating code. Also, is the grep run in a case-insensitive way? Would be useful to do so, or, alternatively, to convert all strings to upper or lower (eg. `toupper()`). For example:
 
 ```r
 sd_sub$EVTYPE <- toupper(sd_sub$EVTYPE)
